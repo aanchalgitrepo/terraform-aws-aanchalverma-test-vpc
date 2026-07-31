@@ -1,8 +1,8 @@
-# terraform-aws-vpc
+# Terraform-AWS-VPC
 
 ## Overview
 
-This Terraform module creayes an AWS VPC with a given CIDR
+This Terraform module creates an AWS VPC with a given CIDR
 block. It also creates multiple subnets (public and private), 
 and for public subnets, it sets up an Internet Gateway (IGW)
 and appropriate route tables.
