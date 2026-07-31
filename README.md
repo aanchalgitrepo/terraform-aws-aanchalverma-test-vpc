@@ -11,7 +11,7 @@ and appropriate route tables.
 
 - Creates a VPC with a specified CIDR block
 - Creates public and private subnets
-- Create an Intenet Geateway (IGW) for public subnets
+- Create an Intenet Gateway (IGW) for public subnets
 - Sets up route tables for public subnets
 
 ## Usage
